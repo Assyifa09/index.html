@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Toko Bunga - About</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #fffafc;
+      color: #333;
+    }
+
+    header {
+      background: #ff9ecf;
+      padding: 15px 30px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+
+    header h1 {
+      margin: 0;
+      color: #fff;
+      font-size: 24px;
+    }
+
+    /* Menu Utama */
+    nav ul.menu {
+      list-style: none;
+      padding: 0;
+      margin: 10px 0 0;
+      display: flex;
+      gap: 20px;
+    }
+
+    nav ul.menu > li {
+      position: relative;
+    }
+
+    nav ul.menu > li > a {
+      text-decoration: none;
+      color: #fff;
+      font-weight: bold;
+      padding: 8px 12px;
+      border-radius: 6px;
+      transition: background 0.3s;
+    }
+
+    nav ul.menu > li > a:hover {
+      background: rgba(255,255,255,0.3);
+    }
+
+    /* Submenu */
+    .submenu {
+      display: none;
+      position: absolute;
+      top: 40px;
+      left: 0;
+      background: #fff;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      min-width: 200px;
+      z-index: 100;
+    }
+
+    .submenu li a {
+      display: block;
+      padding: 10px;
+      text-decoration: none;
+      color: #333;
+      transition: background 0.3s;
+    }
+
+    .submenu li a:hover {
+      background: #ffe0f0;
+    }
+
+    nav ul.menu > li:hover .submenu {
+      display: block;
+    }
+
+    /* Konten */
+    main {
+      padding: 30px;
+      max-width: 800px;
+      margin: auto;
+    }
+
+    .content {
+      display: none;
+      background: #fff;
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      padding: 20px;
+      margin-top: 20px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    }
+
+    .content.active {
+      display: block;
+    }
+
+    .content h2 {
+      color: #ff4da6;
+      margin-top: 0;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+      background: #ff9ecf;
+      color: #fff;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>🌸 Toko Bunga Syifa 🌸</h1>
+    <nav>
+      <ul class="menu">
+        <li>
+          <a href="#">About ▾</a>
+          <ul class="submenu">
+            <li><a href="#" onclick="showContent('tentang')">Tentang Kami</a></li>
+            <li><a href="#" onclick="showContent('layanan')">Layanan Kami</a></li>
+            <li><a href="#" onclick="showContent('promo')">Promo & Diskon</a></li>
+          </ul>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Konten -->
+  <main>
+    <div id="tentang" class="content active">
+      <h2>🌷 Tentang Kami</h2>
+      <p>Haiii, selamat datang di <b>Toko Bunga Syifa</b> 💐  
+      Kami bukan sekadar toko bunga, tapi teman baikmu buat bikin setiap momen jadi lebih indah dan penuh warna ✨.</p>
+      <p>Misi kami simpel: <i>“Bikin hidupmu lebih manis dengan bunga.”</i> 🌸</p>
+    </div>
+
+    <div id="layanan" class="content">
+      <h2>💕 Layanan Kami</h2>
+      <ul>
+        <li>💐 Rangkaian bunga segar sesuai mood</li>
+        <li>🎉 Dekorasi acara spesial (wedding, lamaran, ulang tahun, wisuda)</li>
+        <li>🚚 Delivery cepat & manis</li>
+        <li>🎀 Custom request sesuai warna/tema favorit</li>
+      </ul>
+    </div>
+
+    <div id="promo" class="content">
+      <h2>🎁 Promo & Diskon</h2>
+      <p>Ssttt… siapa sih yang gak suka promo? 😍</p>
+      <ul>
+        <li>✨ Diskon spesial setiap bulan</li>
+        <li>💌 Promo couple: beli buket buat doi, bonus bunga mini buatmu</li>
+        <li>🎂 Birthday treat: potongan harga di hari ulang tahunmu</li>
+        <li>🚚 Gratis ongkir untuk area tertentu</li>
+      </ul>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>Copyright © 2025 Toko Bunga Syifa 🌸 | Instagram: @tokobungasyifa</p>
+  </footer>
+
+  <!-- Script -->
+  <script>
+    function showContent(id) {
+      const contents = document.querySelectorAll('.content');
+      contents.forEach(content => content.classList.remove('active'));
+      document.getElementById(id).classList.add('active');
+    }
+  </script>
+
+</body>
+</html>

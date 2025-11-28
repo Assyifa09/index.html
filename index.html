@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Toko Bunga Syifa</title>
+  <style>
+    body {font-family: Arial, sans-serif; margin:0; padding:0;}
+    header {background:rgb(12, 17, 121); color:white; padding:15px; text-align:center;}
+    nav ul {list-style:none; margin:0; padding:0; display:flex; justify-content:center; background:rgb(12, 17, 121);}
+    nav ul li {position:relative;}
+    nav ul li a {display:block; padding:12px 18px; color:white; text-decoration:none;}
+    nav ul li a:hover {background:rgb(75, 78, 223)}
+
+    /* submenu */
+    .submenu {display:none; position:absolute; background:rgb(12, 17, 121); top:100%; left:0; min-width:180px;}
+    .submenu a {color:white;}
+    nav ul li:hover .submenu {display:block;}
+
+    section {padding:50px 20px;}
+    .jumbotron {background:url(background\ toko\ bunga.jpg) center/cover; color: white; text-align:center; padding:100px 20px;}
+    .jumbotron h1 {font-size:3em; text-shadow:2px 2px 5px rgb(75, 78, 223);}
+
+    /* produk */
+    .produk-grid {display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:20px;}
+    .produk-item {border:1px solid #ddd; border-radius:10px; padding:15px; text-align:center; background:white;}
+    .produk-item img {width:100%; border-radius:10px;}
+    .produk-item h3 {margin:10px 0;}
+    .produk-item button {background:rgb(11, 12, 100); color: #fff;; border:none; padding:10px 15px; border-radius:20px; cursor:pointer;}
+    .produk-item button:hover {background:rgb(73, 75, 231)}
+
+    footer {background:rgb(12, 17, 121); color:white; text-align:center; padding:20px;}
+  </style>
+  <script>
+    function showContent(id) {
+      // sembunyikan semua
+      const sections = document.querySelectorAll("section");
+      sections.forEach(sec => sec.style.display = "none"); 
+      // tampilkan sesuai id
+      document.getElementById(id).style.display = "block";
+    }
+    window.onload = () => showContent('home'); // default ke home
+  </script>
+</head>
+<body>
+
+  <header>
+    <div class="logo">
+                <img src="Elegant_Floral_Business_Logo_-_Navy_and_Teal-removebg-preview (1).png" alt="logo" width="150">
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="#" onclick="showContent('home')">Home</a></li>
+      <li><a href="#" onclick="showContent('produk')">Produk</a></li>
+      <li>
+        <a href="#">About</a>
+        <div class="submenu">
+          <a href="#" onclick="showContent('tentang')">Tentang Kami</a>
+          <a href="#" onclick="showContent('layanan')">Layanan Kami</a>
+          <a href="#" onclick="showContent('promo')">Promo & Diskon</a>
+        </div>
+      </li>
+      <li><a href="#" onclick="showContent('contact')">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Home -->
+  <section id="home" class="jumbotron">
+    <h1>Welcome to My Homepage</h1>
+    <h2>RayuMeraya.flower</h2>
+  <p><marquee>Temukan buket bunga cantik untuk setiap momen—ulang tahun, wisuda, hingga “sekadar bilang sayang”. Didesain dengan cinta, dikirim cepat, siap bikin siapa pun tersenyum. 🌹</marquee></p> 
+  </section>
+
+  <!-- Produk -->
+  <section id="produk">
+    <h2>🛒 Produk Kami</h2>
+    <div class="produk-grid">
+      <div class="produk-item">
+        <img src="Enchanting Wedding Bouquets for Your Special Day.jpg" alt="Buket 1">
+        <h3>Buket 1</h3>
+        <p>Rp 180.000</p>
+        <button>Beli Sekarang</button>
+      </div>
+      <div class="produk-item">
+        <img src="download (7).jpg" alt="Buket 2">
+        <h3>Buket 2</h3>
+        <p>Rp 175.000</p>
+        <button>Beli Sekarang</button>
+      </div>
+      <div class="produk-item">
+        <img src="bukey.jpg" alt="Buket 3">
+        <h3>Buket 3</h3>
+        <p>Rp 200.000</p>
+        <button>Beli Sekarang</button>
+      </div>
+      <div class="produk-item">
+        <img src="download (11).jpg" alt="Buket 4">
+        <h3>Buket 4</h3>
+        <p>Rp 180.000</p>
+        <button>Beli Sekarang</button>
+      </div>
+      <div class="produk-item">
+        <img src="download (20).jpg" alt="Buket 5">
+        <h3>Buket 5</h3>
+        <p>Rp 220.000</p>
+        <button>Beli Sekarang</button>
+      </div>
+      <div class="produk-item">
+        <img src="download (15).jpg" alt="Buket 6">
+        <h3>Buket 6</h3>
+        <p>Rp 120.000</p>
+        <button>Beli Sekarang</button>
+      </div>
+      <div class="produk-item">
+        <img src="download (16).jpg" alt="Buket 7">
+        <h3>Buket 7</h3>
+        <p>Rp 150.000</p>
+        <button>Beli Sekarang</button>
+      </div>
+      <div class="produk-item">
+        <img src="download (18).jpg" alt="Buket 8">
+        <h3>Buket 8</h3>
+        <p>Rp 160.000</p>
+        <button>Beli Sekarang</button>
+      </div>
+      <div class="produk-item">
+        <img src="Lily casablanca bouquet.jpg" alt="Buket 9">
+        <h3>Buket 9</h3>
+        <p>Rp 200.000</p>
+        <button>Beli Sekarang</button>
+      </div>
+      <div class="produk-item">
+        <img src="download (19).jpg" alt="Buket 10">
+        <h3>Buket 10</h3>
+        <p>Rp 240.000</p>
+        <button>Beli Sekarang</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tentang Kami -->
+  <section id="tentang">
+    <h2>Tentang Kami</h2>
+     <p> Haiii, selamat datang di RayuMeraya.flower 💐
+      Kami bukan sekadar toko bunga biasa, tapi teman baikmu buat bikin setiap momen jadi lebih indah dan penuh warna.
+      Mau kasih kejutan buat doi? 🎁
+      Mau bikin acara makin elegan? 💃
+      Atau cuma pengen nyemangatin diri sendiri dengan bunga cantik di meja kerja? 🌸
+      Tenang, kami punya semua rangkaiannya!
+      Bunga-bunga segar pilihan kami selalu dirangkai dengan penuh cinta 💖, biar sampai ke tangan penerima tetap kece, wangi, dan bikin hati meleleh.
+      Pokoknya, misi kami simpel: bikin hidupmu lebih manis dengan bunga ✨</p>
+  </section>
+
+  <!-- Layanan -->
+  <section id="layanan">
+    <h2>Layanan Kami</h2>
+    <ul>
+      <li>🌹 Buket bunga segar</li>
+      <li>🎁 Hampers bunga</li>
+      <li>🚚 Pengiriman cepat & tepat waktu</li>
+      <li>💌 Custom desain sesuai keinginan</li>
+    </ul>
+  </section>
+
+  <!-- Promo -->
+  <section id="promo">
+    <h2>Promo & Diskon</h2>
+    <p>✨ Diskon spesial setiap bulan<br>💌 Promo couple: beli 1 gratis bunga kecil<br>🎂 Diskon ulang tahun spesial</p>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>📍 Alamat: Pemalang, Karang Tengah, Jawa Tengah<br>
+       📞 WA: 0895321092973<br>
+       <a href="https://www.instagram.com/rayumeraya22?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank">📸 IG: @rayumeraya.flower</a></p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Toko Bunga Syifa. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>

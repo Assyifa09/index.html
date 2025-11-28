@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bunga</title>
+    <style>
+        .header{
+            background-color: rgb(12, 17, 121);
+            color: rgb(242, 246, 250);
+            min-height: 50px;
+            margin-top: 20px;
+            height: 200px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+        .content{
+            background-color: rgb(12, 17, 121);
+            color: white;
+            min-height: 500px;
+            overflow: auto;
+        }
+        .footer{
+            background-color: rgb(11, 12, 100);
+            color: aliceblue;
+            min-height: 1px;
+            padding: 5px;
+            text-align: center;
+            clear: both;
+            
+        }
+        .container{
+            width: 1250px;
+            margin: 0 auto;
+        }
+        .menu ul{
+            list-style: none;
+            padding: 0;
+        }
+        .menu ul li{
+            display: inline-block;
+            position:relative;
+        }
+        .menu ul li a{
+            padding: 10px 30px;
+            text-decoration: none;
+            display: inline-block;
+        }
+        .logo img{
+            width: 200px;
+        }
+        .thumbnail{
+            background-color: white;
+            color: black;
+            text-align: center;
+            padding: 10px;
+            width: 270px;
+            margin: 10px;
+            float: left;
+        }
+        .thumbnail img{
+            width: 100%;
+        }
+        ul.submenu{
+            background-color: rgb(12, 6, 107);
+            border: 30px solid rgb(12, 5, 114);
+            text-align: left;
+            position: absolute;
+            top: 10px;
+            left: 0;
+            display: none;
+        }
+        ul.submenu li{
+            display: block;
+        }
+        ul.submenu li a {
+            display: block;
+            padding: 10px 10px;
+        }
+        .menu ul li:hover ul.submenu{
+            display: block;
+        }
+        .jumbotron{
+            width: 100%;
+            padding: 80px 20px;
+            box-sizing: border-box;
+            text-align: center;
+            color: white;
+            background-color: rgb(245, 244, 249);
+            text-decoration: wavy;
+        }
+         body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+         }    
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="logo">
+                <img src="Elegant_Floral_Business_Logo_-_Navy_and_Teal-removebg-preview (1).png" alt="logo" width="150">
+            </div>
+            <div class="menu">
+                <ul>
+                    <li><a href="">Home</a></li>
+                    <li>
+                        <a href="">About</a>
+                        <ul class="submenu">
+                            <li><a href="">Tentang Kami</a></li>
+                            <li><a href="">Layanan Kami</a></li>
+                            <li><a href="">Promo & Diskon</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#kontak">Contact</a></li>
+                    <style>
+                        a{
+                            color: aliceblue;
+                            text-decoration: none;
+                        }
+                        a:hover{
+                            color: cornflowerblue;
+                        }
+                    </style>
+                </ul>
+            </div>
+        </div>
+        </section>
+        <div class="jumbotron jumbotron-fuild text-white" style="background: url(background\ toko\ bunga.jpg) no-repeat center center; background-size: cover; height: 400px;">
+             <h1>Welcome to My Homepage</h1>
+            <h3><p>Selamat datang di RayuMeraya.flower</p></h3>
+            <p><marquee>Temukan buket bunga cantik untuk setiap momen—ulang tahun, wisuda, hingga “sekadar bilang sayang”. Didesain dengan cinta, dikirim cepat, siap bikin siapa pun tersenyum.</marquee></p>
+        </div>
+        <div class="content"> 
+            <h2 style="margin-left: 10px;">My product</h2>
+            <div class="thumbnail">
+                <img src="download (8).jpg" alt="" min-height="auto">
+                <h3>Product 1</h3>
+                <p>Rp 90.000</p>
+            </div>
+            <div class="thumbnail">
+                <img src="fuzzy wire bouquets.jpg" alt="" min-height="auto">
+                <h3>Product 2</h3>
+                <p>Rp 95.000</p>
+            </div>
+            <div class="thumbnail">
+               <img src="- bó hoa kẽm nhung tone tuylip mix ly.jpg" alt="" min-height="auto">
+                <h3>Product 3</h3>
+                <p>Rp 100.000</p>
+            </div>
+            <div class="thumbnail">
+                <img src="download (9).jpg" min-height="auto">
+                <h3>Product 4</h3>
+                <p>Rp 100.000</p>
+            </div>
+            <div class="thumbnail">
+                <img src="Enchanting Wedding Bouquets for Your Special Day.jpg" alt="" min-height="auto">
+                <h3>Product 5</h3>
+                <p>Rp 130.000</p>
+            </div>
+            <div class="thumbnail">
+                <img src="bukey.jpg" alt="" min-height="auto">
+                <h3>Product 6</h3>
+                <p>Rp 135.000</p>
+            </div>
+            <div class="thumbnail">
+                <img src="download (7).jpg" alt="" min-height="auto">
+                <h3>Product 7</h3>
+                <p>Rp 120.000</p>
+            </div>
+            <div class="thumbnail">
+                <img src="download (11).jpg" alt="" min-height="auto">
+                <h3>Product 8</h3>
+                <p>Rp 95.000</p>
+            </div>
+
+        <div class="footer" id="kontak">
+            <footer id="copyright"> <p> Hubungi:<a href="mailto:assyifa@gmail.com">assyifa@gmail.com</a> |
+            Instagram: <a href="https://www.instagram.com/rayumeraya22?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank">@rayumeraya.flower</a></p></footer>
+        <p>&copy; 2025 syifa ns.</p>
+         </footer>
+        </selection>
+
+        </div>    
+    </div>
+</body>
+</html>
